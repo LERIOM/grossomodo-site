@@ -132,7 +132,7 @@ h1, h2, h3 { font-family: var(--font); line-height: 1.15; }
 }
 .logo svg { display: inline-block; height: 0.9em; width: 0.906em; vertical-align: -0.19em; overflow: visible; }
 .logo .bracket { fill: currentColor; }
-.logo .dot { fill: var(--lilac); stroke: currentColor; stroke-width: 4; }
+.logo .dot { fill: var(--coral); stroke: currentColor; stroke-width: 4; }
 .logo-xl { font-size: clamp(1.9rem, 10vw, 4rem); margin: 0; }
 
 main { padding-bottom: 3rem; }
