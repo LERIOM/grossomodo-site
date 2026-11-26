@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grosso Modo&nbsp;: jeu d'estimation</title>
   <meta name="description" content="Grosso Modo, le jeu quotidien d'estimation : 5 quantités que personne ne connaît par cœur, une fourchette pour chacune. Encadre le bon chiffre.">
-  <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0C1020" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FFF4E3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1B2F" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Grosso Modo : jeu d'estimation">
   <meta property="og:description" content="Encadre le bon chiffre. Un défi par jour, 5 questions, une fourchette par question.">
-  <meta property="og:image" content="img/fourchette.png">
+  <meta property="og:url" content="https://leriom.github.io/grossomodo-site/">
+  <meta property="og:image" content="https://leriom.github.io/grossomodo-site/img/og-grosso-modo.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotype grosso [•] modo, accroche « Encadre le bon chiffre. » et un iPhone penché montrant la révélation d'une réponse : « Dedans ! +123 ».">
   <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Quand l'app sera publiée : bannière d'app intelligente de Safari (remplacer 0000000000 par l'identifiant App Store).
   <meta name="apple-itunes-app" content="app-id=0000000000">
   -->
@@ -22,7 +28,7 @@
   <a class="skip" href="#contenu">Aller au contenu</a>
 
   <header class="site-header">
-    <div class="wrap">
+    <div class="wrap wrap-wide">
       <a class="logo" href="./" aria-label="Grosso Modo, accueil"><span aria-hidden="true">grosso <svg viewBox="0 0 100.7 100" width="0.906em" height="0.9em" focusable="false"><rect class="bracket" width="19.3" height="100" rx="10"/><rect class="bracket" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" y="85.8" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="81.4" width="19.3" height="100" rx="10"/><rect class="bracket" x="65" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="65" y="85.8" width="35.7" height="14.2" rx="7.1"/><circle class="dot" cx="50.35" cy="50" r="21"/></svg> modo</span></a>
       <nav aria-label="Pages">
         <a href="support.html">Support</a>
@@ -32,49 +38,176 @@
   </header>
 
   <main id="contenu">
-    <div class="wrap">
+    <div class="wrap wrap-wide">
       <section class="hero" aria-labelledby="titre">
-        <div>
-          <p class="logo logo-xl" aria-hidden="true">grosso <svg viewBox="0 0 100.7 100" width="0.906em" height="0.9em" focusable="false"><rect class="bracket" width="19.3" height="100" rx="10"/><rect class="bracket" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" y="85.8" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="81.4" width="19.3" height="100" rx="10"/><rect class="bracket" x="65" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="65" y="85.8" width="35.7" height="14.2" rx="7.1"/><circle class="dot" cx="50.35" cy="50" r="21"/></svg> modo</p>
-          <h1 id="titre"><span class="visually-hidden">Grosso Modo&nbsp;: </span>Encadre le bon chiffre.</h1>
-          <p class="lead">Chaque jour, 5 quantités que personne ne connaît par cœur. Donne une fourchette&nbsp;: plus elle est serrée et juste, plus tu marques. Trop sûr de toi&nbsp;? Zéro.</p>
-          <!-- Quand l'app sera publiée, remplacer ce bouton par :
-          <a class="btn" href="https://apps.apple.com/app/id0000000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.7-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>Télécharger dans l'App Store</a>
-          -->
-          <p class="btn btn-soon" id="app-store">Bientôt sur l'App Store</p>
+        <div class="hero-card">
+          <div>
+            <p class="logo logo-xl" aria-hidden="true">grosso <svg viewBox="0 0 100.7 100" width="0.906em" height="0.9em" focusable="false"><rect class="bracket" width="19.3" height="100" rx="10"/><rect class="bracket" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" y="85.8" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="81.4" width="19.3" height="100" rx="10"/><rect class="bracket" x="65" width="35.7" height="14.2" rx="7.1"/><rect class="bracket" x="65" y="85.8" width="35.7" height="14.2" rx="7.1"/><circle class="dot" cx="50.35" cy="50" r="21"/></svg> modo</p>
+            <h1 id="titre"><span class="visually-hidden">Grosso Modo&nbsp;: </span><span class="hl">Encadre</span> le bon chiffre.</h1>
+            <p class="lead">Chaque jour, 5 quantités que personne ne connaît par cœur. Donne une fourchette&nbsp;: plus elle est <strong>serrée et juste</strong>, plus tu marques. Trop sûr de toi&nbsp;? Zéro.</p>
+            <div class="cta">
+              <!-- Quand l'app sera publiée, remplacer le tampon « Bientôt sur l'App Store » et la note par :
+              <a class="btn" id="app-store" href="https://apps.apple.com/app/id0000000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.7-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>Télécharger dans l'App Store</a>
+              -->
+              <p class="stamp stamp-ink" id="app-store">Bientôt sur l'App Store</p>
+              <p class="cta-note">iPhone et iPad. Gratuit, sans compte.</p>
+            </div>
+          </div>
+          <figure class="hero-phone">
+            <span class="phone">
+              <picture>
+                <source media="(prefers-color-scheme: dark)" srcset="img/accueil-sombre.webp" type="image/webp">
+                <source media="(prefers-color-scheme: dark)" srcset="img/accueil-sombre.png" type="image/png">
+                <source srcset="img/accueil-clair.webp" type="image/webp">
+                <img src="img/accueil-clair.png" width="640" height="1391" fetchpriority="high"
+                     alt="Écran d'accueil de Grosso Modo : rang « Œil de lynx », série de 12 jours, carte jaune du défi n° 42 « À jouer ! » avec le bouton Jouer, puis la carte de série avec ses jokers et le calendrier de la semaine.">
+              </picture>
+            </span>
+            <span class="sticker s-coral" aria-hidden="true"><span>+61<small>XP</small></span></span>
+            <span class="stamp" aria-hidden="true">Dedans&nbsp;!</span>
+          </figure>
         </div>
-        <figure>
-          <img src="img/fourchette.png" width="640" height="1387"
-               alt="Capture de Grosso Modo : « Combien de personnes ont visité la tour Eiffel en 2017 ? », avec une fourchette de 3,2 millions à 9,7 millions posée sur une règle logarithmique.">
-        </figure>
       </section>
 
-      <ul class="points">
-        <li>
-          <span class="mark" aria-hidden="true">[ ]</span>
-          <h2>Une fourchette, pas un nombre</h2>
-          <p>Fais glisser deux poignées sur une règle de 1 à 10 milliards. Serré et juste&nbsp;: jackpot. Trop large&nbsp;: quelques points. À côté&nbsp;: zéro.</p>
-        </li>
-        <li>
-          <span class="mark" aria-hidden="true">5</span>
-          <h2>Un défi par jour, le même pour tous</h2>
-          <p>5 questions, un score sur 1000, 5 pastilles à partager. Et pour prolonger&nbsp;: Classement, Blitz de 60 secondes, Archive.</p>
-        </li>
-        <li>
-          <span class="mark" aria-hidden="true">✓</span>
-          <h2>Des chiffres vrais, aucune donnée collectée</h2>
-          <p>Chaque réponse est sourcée (INSEE, Statistique Canada, Eurostat…). Aucun compte, aucun pistage&nbsp;: tout reste sur ton iPhone.</p>
-        </li>
-      </ul>
+      <section class="section" aria-labelledby="titre-jeu">
+        <h2 class="section-title" id="titre-jeu">Le jeu, grosso modo</h2>
+        <p class="section-intro">Ni trop large, ni à côté&nbsp;: le jeu récompense l'honnêteté. Un joueur lucide sur son incertitude gagne, un joueur trop sûr de lui est ruiné.</p>
+        <ul class="points">
+          <li class="card">
+            <div class="head">
+              <span class="sticker s-mint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4H5.5v16H9M15 4h3.5v16H15"/><circle class="solid" cx="12" cy="12" r="2.6"/></svg></span>
+              <h3>Une fourchette, pas un nombre</h3>
+            </div>
+            <p>Fais glisser deux poignées sur une règle de 1 à 10 milliards. <strong>Serré et juste</strong>&nbsp;: jackpot. Trop large&nbsp;: quelques points. À côté&nbsp;: zéro.</p>
+          </li>
+          <li class="card">
+            <div class="head">
+              <span class="sticker s-sky tilt-r" aria-hidden="true"><span class="sticker-num">5</span></span>
+              <h3>Un défi par jour, le même pour tous</h3>
+            </div>
+            <p>5 questions, un score sur 1000, 5 pastilles à partager. Défie un ami sur le même défi, puis reviens demain&nbsp;: un nouveau t'attend.</p>
+          </li>
+          <li class="card">
+            <div class="head">
+              <span class="sticker s-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+              <h3>La révélation, à suspense</h3>
+            </div>
+            <p>Tu valides, le curseur de la réponse file sur la règle, ralentit… et se pose. Dedans&nbsp;? Le tampon claque. Raté de peu&nbsp;? Le jeu te dit de combien.</p>
+            <div class="extra" aria-hidden="true">
+              <span class="stamp stamp-success">Dedans&nbsp;! +186</span>
+            </div>
+          </li>
+          <li class="card">
+            <div class="head">
+              <span class="sticker s-coral tilt-r" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="solid" d="M12.6 2.5c.7 3.1 4.9 5.2 4.9 10.3a5.5 5.5 0 0 1-11 0c0-2.7 1.5-4.4 2.6-5.4.2 1.8 1.1 2.9 2.2 3.4.2-3.3-.2-5.6 1.3-8.3z"/></svg></span>
+              <h3>Des rangs et une série qui pardonne</h3>
+            </div>
+            <p>Chaque partie rapporte de l'XP&nbsp;: 12 rangs à gravir, de <strong>Doigt mouillé</strong> à <strong>Grosso Modo absolu</strong>.</p>
+            <p>Tous les 7 jours d'affilée, ta série gagne un <strong>joker</strong>&nbsp;: un jour oublié est couvert, la série continue.</p>
+          </li>
+          <li class="card">
+            <div class="head">
+              <span class="sticker s-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="solid" d="M13.5 2 4.5 13.5h6.2L9.8 22l9.2-12h-6.3z"/></svg></span>
+              <h3>Blitz et Archive</h3>
+            </div>
+            <p><strong>Blitz</strong>&nbsp;: 60 secondes, un chiffre, quatre propositions. Une partie offerte chaque jour.</p>
+            <p><strong>Archive</strong>&nbsp;: un jour manqué&nbsp;? Les 7 derniers défis restent jouables.</p>
+          </li>
+          <li class="postit">
+            <div class="postit-in">
+              <div class="head">
+                <span class="sticker s-sky tilt-r" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6z"/><path d="M8.8 12.2l2.3 2.3 4.3-4.6"/></svg></span>
+                <h3>Des chiffres vrais, aucune donnée collectée</h3>
+              </div>
+              <p><span class="label">Pourquoi&nbsp;?</span> Chaque réponse vient d'une source publique (INSEE, Statistique Canada, Eurostat, Banque mondiale…), expliquée après la question.</p>
+              <p><strong>Aucun compte, aucun pistage</strong>&nbsp;: ton rang, ton XP et ta série sont calculés sur ton iPhone et y restent.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="titre-plus">
+        <div class="card plus">
+          <span class="sticker s-lilac" aria-hidden="true"><span class="sticker-num">+</span></span>
+          <div>
+            <h2 id="titre-plus">Grosso Modo+</h2>
+            <p>Un <mark>achat unique</mark>, sans abonnement, pour toujours. Le défi du jour reste gratuit pour tout le monde, sans limite.</p>
+            <ul>
+              <li>Blitz illimité</li>
+              <li>L'archive complète des défis passés</li>
+              <li>Aucune publicité</li>
+              <li>Les catégories thématiques à venir</li>
+            </ul>
+            <p class="fine">Grosso Modo+ ne fait pas monter plus vite&nbsp;: l'XP et les jokers sont les mêmes pour tous.</p>
+          </div>
+          <p class="price"><span class="amount">4,99&nbsp;€</span><span class="per">une fois pour toutes</span></p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-galerie">
+        <h2 class="section-title" id="titre-galerie">En papier et en ardoise</h2>
+        <p class="section-intro">L'app suit le réglage de ton iPhone&nbsp;: papier crème le jour, ardoise le soir.</p>
+        <ul class="gallery">
+          <li>
+            <figure>
+              <span class="phone">
+                <picture>
+                  <source srcset="img/fourchette.webp" type="image/webp">
+                  <img src="img/fourchette.png" width="480" height="1044" loading="lazy" decoding="async"
+                       alt="Question du défi en clair : « Combien de naissances le Québec a-t-il enregistrées en 2025 ? », fourchette de 41 000 à 120 000 posée sur la règle logarithmique, bouton Valider.">
+                </picture>
+              </span>
+              <figcaption><span class="tag">Papier</span> Encadre la réponse sur la règle.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <span class="phone">
+                <picture>
+                  <source srcset="img/revelation-sombre.webp" type="image/webp">
+                  <img src="img/revelation-sombre.png" width="480" height="1044" loading="lazy" decoding="async"
+                       alt="Révélation en sombre : tampon vert « Dedans ! +123 », la réponse 78 200 naissances surlignée en jaune, et la règle où la vraie valeur tombe dans la fourchette.">
+                </picture>
+              </span>
+              <figcaption><span class="tag">Ardoise</span> Dedans&nbsp;! Le tampon claque.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <span class="phone">
+                <picture>
+                  <source srcset="img/rang-clair.webp" type="image/webp">
+                  <img src="img/rang-clair.png" width="480" height="1044" loading="lazy" decoding="async"
+                       alt="Écran Mon rang en clair : sticker « Œil de lynx », rang 4 avec 758 XP, plus que 42 XP pour Pifomètre d'or, puis la liste des 12 rangs qui commence par Doigt mouillé.">
+                </picture>
+              </span>
+              <figcaption><span class="tag">Papier</span> 12 rangs à gravir.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <span class="phone">
+                <picture>
+                  <source srcset="img/fin-sombre.webp" type="image/webp">
+                  <img src="img/fin-sombre.png" width="480" height="1044" loading="lazy" decoding="async"
+                       alt="Fin de partie en sombre : score de 414 sur 1000, tampon « Pas mal du tout », cinq pastilles de couleur, largeur moyenne ×4,2 et 3 fourchettes justes sur 4.">
+                </picture>
+              </span>
+              <figcaption><span class="tag">Ardoise</span> Ton score, tes 5 pastilles.</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </section>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap wrap-wide">
       <p>© 2026 Grosso Modo</p>
       <nav aria-label="Liens utiles">
-        <a href="confidentialite.html">Confidentialité</a>
         <a href="support.html">Support</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mailto:contact.hulotapp@gmail.com?subject=Grosso%20Modo%20%E2%80%94%20Support">Nous écrire</a>
       </nav>
     </div>
   </footer>
