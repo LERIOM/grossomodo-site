@@ -39,6 +39,18 @@
 
   <main id="contenu">
     <div class="wrap wrap-wide">
+      <section class="section duel" id="duel" aria-labelledby="titre-duel" hidden>
+        <div class="card duel-card">
+          <span class="sticker s-coral" aria-hidden="true"><span class="sticker-num">VS</span></span>
+          <div>
+            <h2 id="titre-duel">On te défie sur Grosso Modo</h2>
+            <p id="duel-texte">Un ami a joué ce défi. À toi de faire mieux.</p>
+            <p><a class="btn" id="duel-lien" href="grossomodo://duel">Ouvrir le duel dans Grosso Modo</a></p>
+            <p class="fine">Le bouton ouvre l'app si elle est installée sur cet iPhone ou cet iPad. Pas encore l'app&nbsp;? Elle arrive bientôt sur l'App Store.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="hero" aria-labelledby="titre">
         <div class="hero-card">
           <div>
@@ -135,8 +147,6 @@
             <ul>
               <li>Blitz illimité</li>
               <li>L'archive complète des défis passés</li>
-              <li>Aucune publicité</li>
-              <li>Les catégories thématiques à venir</li>
             </ul>
             <p class="fine">Grosso Modo+ ne fait pas monter plus vite&nbsp;: l'XP et les jokers sont les mêmes pour tous.</p>
           </div>
@@ -200,6 +210,25 @@
       </section>
     </div>
   </main>
+
+  <!-- Lien de duel : l'app partage https://…/grossomodo-site/?d=jour&s=score&p=pastilles[&n=prénom].
+       Ce script ne fait que lire l'adresse de la page et préparer le lien grossomodo://duel ; il n'envoie rien. -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var d = q.get('d'), s = q.get('s'), p = q.get('p'), n = (q.get('n') || '').slice(0, 24);
+      if (!/^\d{1,5}$/.test(d || '') || !/^\d{1,4}$/.test(s || '') || !/^[VJR]{1,5}$/.test(p || '')) return;
+      if (Number(s) > 1000) return;
+      var link = 'grossomodo://duel?d=' + d + '&s=' + s + '&p=' + p + (n ? '&n=' + encodeURIComponent(n) : '');
+      var emoji = { V: '\uD83D\uDFE9', J: '\uD83D\uDFE8', R: '\uD83D\uDFE5' };
+      var pastilles = p.split('').map(function (c) { return emoji[c]; }).join('');
+      document.getElementById('duel-lien').setAttribute('href', link);
+      document.getElementById('titre-duel').textContent = (n ? n + ' te défie' : 'On te défie') + ' sur Grosso Modo';
+      document.getElementById('duel-texte').textContent =
+        'Défi n° ' + (Number(d) + 1) + ' : ' + s + ' points sur 1 000 ' + pastilles + '. À toi de faire mieux.';
+      document.getElementById('duel').hidden = false;
+    })();
+  </script>
 
   <footer class="site-footer">
     <div class="wrap wrap-wide">

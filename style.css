@@ -381,3 +381,11 @@ mark, .hl {
   .hero-phone .sticker { left: -0.5rem; }
   .hero-phone .stamp { right: -0.4rem; }
 }
+
+/* Carte de duel (affichée quand la page reçoit un lien de duel). */
+.duel { margin-top: 1rem; }
+.duel-card { display: flex; gap: 1rem; align-items: flex-start; }
+.duel-card h2 { margin-top: 0; }
+.duel-card .sticker-num { font-size: 1.05rem; }
+@media (max-width: 540px) { .duel-card { flex-direction: column; } }
+
